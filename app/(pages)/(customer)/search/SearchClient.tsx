@@ -337,7 +337,7 @@ export default function SearchClient() {
 
   const { data, isLoading, isFetching, isError } = useListStorefrontProductsQuery({
     search: q || undefined,
-    category: categories.length ? categories : undefined,
+    category: categories.length ? categories.join(",") : undefined,
     minPrice: min,
     maxPrice: max,
     types: types.length ? types : undefined,

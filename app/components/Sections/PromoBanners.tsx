@@ -51,7 +51,7 @@ export default function PromoBanners() {
           className="relative isolate min-h-[250px] overflow-hidden rounded-2xl bg-[#d6eadb] sm:min-h-[270px]"
         >
           <Image
-            src="/images/flyer2.webp"
+            src="/images/flyer2.png"
             alt=""
             fill
             sizes="(min-width: 1024px) 360px, 50vw"

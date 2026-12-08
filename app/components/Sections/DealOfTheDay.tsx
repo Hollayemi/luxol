@@ -17,7 +17,7 @@ export default function DealOfTheDay() {
       viewAllLabel="View all deals →"
       products={data?.data.items ?? []}
       isLoading={isLoading}
-      emptyMessage="No deals right now — check back soon."
+      emptyMessage="No deals right now  check back soon."
     />
   );
 }
