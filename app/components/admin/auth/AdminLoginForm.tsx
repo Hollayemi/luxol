@@ -92,11 +92,11 @@ export default function AdminLoginForm({
 
   return (
     <>
-      <GoogleButton onClick={handleGoogle} disabled={loading} />
+      {/* <GoogleButton onClick={handleGoogle} disabled={loading} />
 
       <div className="my-6">
         <OrDivider />
-      </div>
+      </div> */}
 
       <form method="post" onSubmit={handleSubmit} noValidate className="space-y-5">
         <TextField
